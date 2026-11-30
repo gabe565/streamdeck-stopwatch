@@ -55,7 +55,7 @@ jobs:
         id: changelog
         uses: gabe565/changelog-generator@v1
       - name: Release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
         with:
           body: ${{ steps.changelog.outputs.changelog }}
           files: com.gabe565.stopwatch.streamDeckPlugin
